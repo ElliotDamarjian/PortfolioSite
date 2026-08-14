@@ -9,7 +9,7 @@ export default function SectionHeading({
 }) {
   return (
     <div className="mb-12 text-center">
-      <p className="font-mono text-xs text-cyan">
+      <p className="font-mono text-xs text-silver">
         <span className="text-foreground-muted">$</span> {command}
       </p>
       <h2 className="mt-3 text-3xl font-bold tracking-tight text-foreground sm:text-4xl">

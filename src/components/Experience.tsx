@@ -26,7 +26,7 @@ export default function Experience() {
                   <h3 className="text-lg font-semibold text-foreground sm:text-xl">
                     {job.role}
                   </h3>
-                  <p className="font-mono text-sm text-cyan">{job.company}</p>
+                  <p className="font-mono text-sm text-silver">{job.company}</p>
                 </div>
                 <p className="font-mono text-xs text-foreground-muted sm:text-sm">
                   {job.period}
@@ -41,7 +41,7 @@ export default function Experience() {
               <ul className="mt-5 space-y-2.5 text-sm text-foreground-muted sm:text-base">
                 {job.points.map((point) => (
                   <li key={point} className="flex gap-3">
-                    <span className="mt-1 text-cyan">▹</span>
+                    <span className="mt-1 text-silver">▹</span>
                     <span>{point}</span>
                   </li>
                 ))}

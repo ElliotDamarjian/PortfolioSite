@@ -1,17 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  --background: #0a192f;
-  --background-elevated: #112240;
-  --foreground: #e6f1ff;
-  --foreground-muted: #8892b0;
-  --border: #233554;
-  --cyan: #00f5ff;
-  --cyan-bright: #7dfaff;
-  --accent: #00f5ff;
+  --background: #001f3f;
+  --background-elevated: #00152b;
+  --foreground: #ffffff;
+  --foreground-muted: #a6b3bf;
+  --border: #29435f;
+  --silver: #e2e8f0;
+  --silver-bright: #ffffff;
+  --accent: #e2e8f0;
   --accent-2: #5da37b;
   --accent-3: #ffb700;
-  --gold: #ffb700;
 }
 
 @theme inline {
@@ -20,12 +19,11 @@
   --color-foreground: var(--foreground);
   --color-foreground-muted: var(--foreground-muted);
   --color-border: var(--border);
-  --color-cyan: var(--cyan);
-  --color-cyan-bright: var(--cyan-bright);
+  --color-silver: var(--silver);
+  --color-silver-bright: var(--silver-bright);
   --color-accent: var(--accent);
   --color-accent-2: var(--accent-2);
   --color-accent-3: var(--accent-3);
-  --color-gold: var(--gold);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
@@ -41,7 +39,7 @@ body {
 }
 
 ::selection {
-  background: var(--cyan);
+  background: var(--silver);
   color: var(--background);
 }
 
@@ -49,12 +47,12 @@ body {
 .grid-field {
   background-image: linear-gradient(
       to right,
-      color-mix(in srgb, var(--cyan) 14%, transparent) 1px,
+      color-mix(in srgb, var(--silver) 14%, transparent) 1px,
       transparent 1px
     ),
     linear-gradient(
       to bottom,
-      color-mix(in srgb, var(--cyan) 14%, transparent) 1px,
+      color-mix(in srgb, var(--silver) 14%, transparent) 1px,
       transparent 1px
     );
   background-size: 34px 34px;
@@ -62,14 +60,14 @@ body {
 
 /* Circuit-trace pathways layered above the grid for extra PCB texture */
 .trace-accents {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260'%3E%3Cg fill='none' stroke='%2300f5ff' stroke-width='1.1' stroke-linecap='square'%3E%3Cpath d='M30 0 V44 H110 V96'/%3E%3Cpath d='M0 150 H60 V206 H140 V260'/%3E%3Cpath d='M170 24 H260'/%3E%3Cpath d='M196 104 V176 H260'/%3E%3Cpath d='M0 74 H30'/%3E%3Cpath d='M230 0 V64 H196'/%3E%3C/g%3E%3Cg fill='%2300f5ff'%3E%3Ccircle cx='30' cy='44' r='2.8'/%3E%3Ccircle cx='110' cy='44' r='2.8'/%3E%3Ccircle cx='110' cy='96' r='2.8'/%3E%3Ccircle cx='60' cy='150' r='2.8'/%3E%3Ccircle cx='60' cy='206' r='2.8'/%3E%3Ccircle cx='140' cy='206' r='2.8'/%3E%3Ccircle cx='196' cy='104' r='2.8'/%3E%3Ccircle cx='196' cy='176' r='2.8'/%3E%3Ccircle cx='230' cy='64' r='2.8'/%3E%3C/g%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260'%3E%3Cg fill='none' stroke='%23e2e8f0' stroke-width='1.1' stroke-linecap='square'%3E%3Cpath d='M30 0 V44 H110 V96'/%3E%3Cpath d='M0 150 H60 V206 H140 V260'/%3E%3Cpath d='M170 24 H260'/%3E%3Cpath d='M196 104 V176 H260'/%3E%3Cpath d='M0 74 H30'/%3E%3Cpath d='M230 0 V64 H196'/%3E%3C/g%3E%3Cg fill='%23e2e8f0'%3E%3Ccircle cx='30' cy='44' r='2.8'/%3E%3Ccircle cx='110' cy='44' r='2.8'/%3E%3Ccircle cx='110' cy='96' r='2.8'/%3E%3Ccircle cx='60' cy='150' r='2.8'/%3E%3Ccircle cx='60' cy='206' r='2.8'/%3E%3Ccircle cx='140' cy='206' r='2.8'/%3E%3Ccircle cx='196' cy='104' r='2.8'/%3E%3Ccircle cx='196' cy='176' r='2.8'/%3E%3Ccircle cx='230' cy='64' r='2.8'/%3E%3C/g%3E%3C/svg%3E");
   background-repeat: repeat;
   background-size: 260px 260px;
 }
 
 /* Bordered HUD panel used for cards throughout the site */
 .console-panel {
-  --glow: var(--cyan);
+  --glow: var(--silver);
   position: relative;
   border: 1px solid var(--border);
   background: var(--background-elevated);
@@ -90,20 +88,28 @@ body {
 /* The larger console-window used for the hero: same panel, always-crisp border */
 .console-window {
   position: relative;
-  border: 1px solid var(--cyan);
+  border: 1px solid var(--silver);
   background: var(--background-elevated);
   border-radius: 6px;
   box-shadow: 0 20px 40px -24px rgba(0, 0, 0, 0.8);
 }
 
-/* Gold solder-pad marker: a physical connection point at a panel corner */
-.pcb-pad {
+/* Mounting-hole marker: a physical connection point at a panel corner */
+.mount-hole {
   position: absolute;
-  width: 8px;
-  height: 8px;
+  width: 10px;
+  height: 10px;
   border-radius: 9999px;
-  border: 1.5px solid var(--gold);
+  border: 1.5px solid color-mix(in srgb, var(--silver) 80%, transparent);
   background: var(--background);
+}
+
+.mount-hole::after {
+  content: "";
+  position: absolute;
+  inset: 2.5px;
+  border-radius: 9999px;
+  border: 1px solid var(--border);
 }
 
 .corner-bracket {
@@ -123,26 +129,26 @@ body {
 .corner-bracket.tl {
   top: -1px;
   left: -1px;
-  border-top: 1.5px solid var(--cyan);
-  border-left: 1.5px solid var(--cyan);
+  border-top: 1.5px solid var(--silver);
+  border-left: 1.5px solid var(--silver);
 }
 .corner-bracket.tr {
   top: -1px;
   right: -1px;
-  border-top: 1.5px solid var(--cyan);
-  border-right: 1.5px solid var(--cyan);
+  border-top: 1.5px solid var(--silver);
+  border-right: 1.5px solid var(--silver);
 }
 .corner-bracket.bl {
   bottom: -1px;
   left: -1px;
-  border-bottom: 1.5px solid var(--cyan);
-  border-left: 1.5px solid var(--cyan);
+  border-bottom: 1.5px solid var(--silver);
+  border-left: 1.5px solid var(--silver);
 }
 .corner-bracket.br {
   bottom: -1px;
   right: -1px;
-  border-bottom: 1.5px solid var(--cyan);
-  border-right: 1.5px solid var(--cyan);
+  border-bottom: 1.5px solid var(--silver);
+  border-right: 1.5px solid var(--silver);
 }
 
 /* Dashed pin row along the bottom edge of small chip tiles */
@@ -174,7 +180,7 @@ body {
   height: 2px;
   background-image: repeating-linear-gradient(
     to right,
-    var(--cyan) 0 8px,
+    var(--silver) 0 8px,
     transparent 8px 14px
   );
   opacity: 0.45;
@@ -189,15 +195,15 @@ body {
 
 /* Outline HUD button */
 .console-btn {
-  border: 1px solid var(--cyan);
-  color: var(--cyan);
+  border: 1px solid var(--silver);
+  color: var(--silver);
   transition:
     background-color 150ms ease,
     color 150ms ease;
 }
 
 .console-btn:hover {
-  background: var(--cyan);
+  background: var(--silver);
   color: var(--background);
 }
 

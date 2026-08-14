@@ -35,7 +35,7 @@ export default function Nav() {
           href="#top"
           className="flex items-center gap-2 font-mono text-sm font-semibold tracking-tight text-foreground"
         >
-          <span className="flex h-5 w-5 items-center justify-center border border-cyan/60 text-[10px] text-cyan">
+          <span className="flex h-5 w-5 items-center justify-center border border-silver/60 text-[10px] text-silver">
             ED
           </span>
           elliot
@@ -63,7 +63,7 @@ export default function Nav() {
             target="_blank"
             rel="noreferrer"
             aria-label="GitHub"
-            className="text-foreground-muted transition-colors hover:text-cyan"
+            className="text-foreground-muted transition-colors hover:text-silver"
           >
             <LuGithub size={18} />
           </a>
@@ -72,7 +72,7 @@ export default function Nav() {
             target="_blank"
             rel="noreferrer"
             aria-label="LinkedIn"
-            className="text-foreground-muted transition-colors hover:text-cyan"
+            className="text-foreground-muted transition-colors hover:text-silver"
           >
             <LuLinkedin size={18} />
           </a>
@@ -109,7 +109,7 @@ export default function Nav() {
           <a
             href="#contact"
             onClick={() => setOpen(false)}
-            className="py-2 text-cyan"
+            className="py-2 text-silver"
           >
             Contact
           </a>

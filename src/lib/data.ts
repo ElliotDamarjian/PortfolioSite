@@ -3,6 +3,7 @@ import {
   SiSharp,
   SiPython,
   SiTypescript,
+  SiJavascript,
   SiKotlin,
   SiCplusplus,
   SiReact,
@@ -10,6 +11,8 @@ import {
   SiDotnet,
   SiCloudflareworkers,
   SiPostman,
+  SiDocker,
+  SiGit,
   SiMysql,
   SiFirebase,
   SiMongodb,
@@ -18,6 +21,7 @@ import {
 } from "react-icons/si";
 import { TbSql, TbApi } from "react-icons/tb";
 import { LuCloud, LuBug, LuBinary } from "react-icons/lu";
+import { FaAws } from "react-icons/fa6";
 
 export const personal = {
   name: "Elliot Damarjian",
@@ -48,6 +52,7 @@ export const skillCategories: SkillCategory[] = [
       { name: "C#", icon: SiSharp, color: "#A179DC" },
       { name: "Python", icon: SiPython, color: "#FFD43B" },
       { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
+      { name: "JavaScript", icon: SiJavascript, color: "#F7DF1E" },
       { name: "Kotlin", icon: SiKotlin, color: "#7F52FF" },
       { name: "C++", icon: SiCplusplus, color: "#659AD2" },
       { name: "SQL", icon: TbSql, color: "#14B8A6" },
@@ -60,6 +65,9 @@ export const skillCategories: SkillCategory[] = [
       { name: "Next.js", icon: SiNextdotjs, color: "#E5E5E5" },
       { name: "ASP.NET Core", icon: SiDotnet, color: "#8A63F2" },
       { name: "Cloudflare Workers", icon: SiCloudflareworkers, color: "#F38020" },
+      { name: "AWS", icon: FaAws, color: "#FF9900" },
+      { name: "Docker", icon: SiDocker, color: "#2496ED" },
+      { name: "Git", icon: SiGit, color: "#F05032" },
       { name: "Postman", icon: SiPostman, color: "#FF6C37" },
     ],
   },

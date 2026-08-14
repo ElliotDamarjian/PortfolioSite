@@ -9,38 +9,34 @@ export default function Hero() {
     >
       <div className="fade-up relative z-10 mx-auto w-full max-w-2xl">
         <div className="console-window px-5 py-6 sm:px-10 sm:py-8">
-          <span className="corner-bracket tl" aria-hidden="true" />
-          <span className="corner-bracket tr" aria-hidden="true" />
-          <span className="corner-bracket bl" aria-hidden="true" />
-          <span className="corner-bracket br" aria-hidden="true" />
           <span
-            className="pcb-pad"
-            style={{ top: -4, left: -4 }}
+            className="mount-hole"
+            style={{ top: -5, left: -5 }}
             aria-hidden="true"
           />
           <span
-            className="pcb-pad"
-            style={{ top: -4, right: -4 }}
+            className="mount-hole"
+            style={{ top: -5, right: -5 }}
             aria-hidden="true"
           />
           <span
-            className="pcb-pad"
-            style={{ bottom: -4, left: -4 }}
+            className="mount-hole"
+            style={{ bottom: -5, left: -5 }}
             aria-hidden="true"
           />
           <span
-            className="pcb-pad"
-            style={{ bottom: -4, right: -4 }}
+            className="mount-hole"
+            style={{ bottom: -5, right: -5 }}
             aria-hidden="true"
           />
 
-          <p className="font-mono text-xs text-cyan">
+          <p className="font-mono text-xs text-silver">
             <span className="text-foreground-muted">$</span> whoami
           </p>
 
           <h1 className="mt-3 font-mono text-4xl font-bold uppercase tracking-tight text-foreground sm:text-5xl">
             {personal.name}
-            <span className="cursor-blink text-cyan">_</span>
+            <span className="cursor-blink text-silver">_</span>
           </h1>
           <p className="mt-2 font-mono text-sm uppercase tracking-widest text-foreground-muted">
             {personal.title}
@@ -49,16 +45,18 @@ export default function Hero() {
           <div className="scanner-line mt-6 w-36" aria-hidden="true" />
 
           <div className="mt-6 grid gap-4 sm:grid-cols-[1fr_auto]">
-            <div className="rounded border border-cyan/20 bg-background/60 p-4">
-              <p className="font-mono text-xs uppercase tracking-widest text-cyan">
-                Software Developer // Backend-Focused
+            <div className="relative rounded border border-silver/20 bg-background/60 p-4">
+              <span className="corner-bracket tl" aria-hidden="true" />
+              <span className="corner-bracket br" aria-hidden="true" />
+              <p className="font-mono text-xs uppercase tracking-widest text-silver">
+                Software Developer
               </p>
               <p className="mt-3 text-sm leading-relaxed text-foreground-muted">
                 {personal.summary}
               </p>
             </div>
 
-            <div className="w-full rounded border border-cyan/20 bg-background/60 p-4 font-mono text-[11px] sm:w-40">
+            <div className="w-full rounded border border-silver/20 bg-background/60 p-4 font-mono text-[11px] sm:w-40">
               <p className="mb-2 text-foreground-muted">PAGE_INFO</p>
               <div className="space-y-1.5">
                 <div className="flex items-center justify-between gap-2">

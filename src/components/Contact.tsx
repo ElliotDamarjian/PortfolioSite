@@ -36,7 +36,7 @@ export default function Contact() {
           Business inquiry?{" "}
           <a
             href={`mailto:${personal.email}`}
-            className="text-cyan underline decoration-cyan/40 underline-offset-4 hover:text-foreground"
+            className="text-silver underline decoration-silver/40 underline-offset-4 hover:text-foreground"
           >
             Email me!
           </a>
@@ -53,7 +53,7 @@ export default function Contact() {
             >
               <span className="corner-bracket tl" aria-hidden="true" />
               <span className="corner-bracket br" aria-hidden="true" />
-              <Icon size={20} className="text-cyan" />
+              <Icon size={20} className="text-silver" />
               <span className="break-all">{label}</span>
             </a>
           ))}
