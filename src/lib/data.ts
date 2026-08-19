@@ -125,6 +125,13 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    name: "Satellite Tracker",
+    description:
+      "Real-time satellite tracking on a 3D globe — SGP4 orbital propagation from live CelesTrak TLE data in a C# API, rendered with CesiumJS. Includes satellite search, geolocation-based visibility and pass predictions, and side-by-side orbital comparison.",
+    tech: ["C#", "ASP.NET Core", "TypeScript", "Next.js", "CesiumJS"],
+    color: "#38BDF8",
+  },
+  {
     name: "Weather Data Analyzer",
     description:
       "A data-analysis sandbox for structured weather datasets, built to keep exploring new techniques over time. Pipelines handle filtering, aggregation, and trend detection, and clustering surfaces patterns and anomalies across environmental conditions.",
