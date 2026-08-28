@@ -121,6 +121,7 @@ export type Project = {
   description: string;
   tech: string[];
   color: string;
+  link?: string;
 };
 
 export const projects: Project[] = [
@@ -130,6 +131,7 @@ export const projects: Project[] = [
       "Real-time satellite tracking on a 3D globe — SGP4 orbital propagation from live CelesTrak TLE data in a C# API, rendered with CesiumJS. Includes satellite search, geolocation-based visibility and pass predictions, and side-by-side orbital comparison.",
     tech: ["C#", "ASP.NET Core", "TypeScript", "Next.js", "CesiumJS"],
     color: "#38BDF8",
+    link: "https://satellites.elliotdamarjian.com",
   },
   {
     name: "Weather Data Analyzer",

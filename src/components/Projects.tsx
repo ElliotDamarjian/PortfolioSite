@@ -48,6 +48,17 @@ export default function Projects() {
                   </span>
                 ))}
               </div>
+
+              {project.link && (
+                <a
+                  href={project.link}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-4 inline-flex items-center gap-1 text-sm text-silver underline decoration-silver/40 underline-offset-4 hover:text-foreground"
+                >
+                  View Live →
+                </a>
+              )}
             </div>
           ))}
         </div>
